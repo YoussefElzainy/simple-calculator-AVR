@@ -1,36 +1,21 @@
-# simple-calculator-AVR
-# AVR Calculator (LCD + Keypad)
+# AVR Calculator
 
-## 📌 Overview
-A simple calculator project implemented on **AVR Microcontroller (ATmega32)** using **16x2 LCD** and **4x4 Keypad**.  
-The calculator supports basic arithmetic operations:
+A four-function calculator on an ATmega32 with a 16x2 LCD and a 4x4 keypad, written in C and simulated in Proteus.
 
-- Addition (+)
-- Subtraction (-)
-- Multiplication (*)
-- Division (/)
+## Features
 
-## ⚙️ Tools & Technologies
-- Language: C (AVR-GCC / Atmel Studio)
-- Hardware: ATmega32, 16x2 LCD, 4x4 Keypad
-- Simulation: Proteus
+- Addition, subtraction, multiplication and division
+- Decimal results
+- Clear key
 
-## 🚀 Features
-- Real-time display on LCD
-- Input from keypad
-- Handles floating point results (e.g., `58 / 9 = 6.44`)
-- Clear and reset functionality
+## Structure
 
-## 📂 Project Structure
-AVR-Calculator/
-├── code/ # source code (C files)
+| Folder | Contents |
+|---|---|
+| `code/` | Application, LCD and keypad sources |
+| `header files/` | Driver headers |
+| `simulation/` | Proteus project |
 
-├── inc/ # header files
+## Demo
 
-├── simulation/ # Proteus project files
-
-└── README.md # project documentation
-
-## 📸 Demo
 <img width="1022" height="558" alt="image" src="https://github.com/user-attachments/assets/97e9feac-1555-4f52-ac5c-5ceb942bf8ea" />
-
