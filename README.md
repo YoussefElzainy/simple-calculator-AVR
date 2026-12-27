@@ -2,6 +2,10 @@
 
 A four-function calculator on an ATmega32 with a 16x2 LCD and a 4x4 keypad, written in C and simulated in Proteus.
 
+## Overview Diagram
+
+![AVR Calculator overview diagram](docs/overview.png)
+
 ## Features
 
 - Addition, subtraction, multiplication and division
